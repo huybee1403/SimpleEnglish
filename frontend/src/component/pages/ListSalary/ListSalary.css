@@ -1,0 +1,152 @@
+.button-group {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.button-group .salary_month {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.button-group .salary_arrow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.button-group .salary_arrow .arrow {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #97d4ff;
+    background-color: #f6fbff;
+    cursor: pointer;
+    border-radius: 50%;
+}
+.button-group .salary_arrow .arrow.disabled {
+    pointer-events: initial;
+    border-color: #e6e6e6;
+    background-color: #fff;
+    cursor: alias;
+}
+.button-group .salary_month h3 {
+    font-size: 20px;
+}
+.layout-filter .c-button-1 {
+    border-radius: 8px;
+    background: #52b8ff;
+    padding: 16px 24px 16px;
+    color: #f6fbff;
+    font-weight: 500;
+    font-size: 16px;
+    display: inline-flex;
+    gap: 8px;
+    text-align: center;
+    cursor: pointer;
+    border: none;
+}
+.modal_box .table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+.modal_box .table-1 {
+    font-size: 14px;
+    min-width: 650px;
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 8px;
+    overflow: hidden;
+}
+.modal_box .table-1 thead {
+    background: #f6f6f6;
+}
+.modal_box .table-1 th,
+.table-1 td {
+    font-weight: normal;
+    color: #808080;
+    padding: 20px;
+    text-align: center;
+}
+.modal_box .salary_form {
+    width: 50%;
+    margin-left: auto;
+    margin-top: 32px;
+}
+.modal_box .salary_form .salary_input {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    justify-content: flex-end;
+    margin-bottom: 16px;
+}
+.modal_box .salary_form .salary_input .c-form-border {
+    transition: border-color 0.5s ease-in-out;
+    border-radius: 6px;
+    background: #ffffff;
+    cursor: pointer;
+    position: relative;
+}
+.modal_box .salary_form .salary_input .c-form-border span {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #808080;
+    font-weight: 300;
+    z-index: 999;
+}
+.modal_box .salary_form .salary_input .c-form-border .c_input {
+    border: 0.5px solid #cccccc;
+    padding: 12px;
+    transition: 0.5s;
+    height: 100%;
+    cursor: pointer;
+    border-radius: 6px;
+}
+.modal_box .salary_form .salary_input .c-form-border .c_input:disabled {
+    background: #f6f6f6;
+}
+.modal_box .salary_input .c-form-border .c_input:focus {
+    outline: none;
+    border-color: #52b8ff;
+}
+.modal_box .salary_form textarea {
+    border-radius: 8px;
+    border: none;
+    display: block;
+    padding: 16px;
+    width: 100%;
+    outline: none;
+    resize: vertical;
+    line-height: 1.6;
+}
+.modal_box .salary_total {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-top: 32px;
+}
+
+.modal_box .salary_total i {
+    border-radius: 8px;
+    background: #dcf1ff;
+    width: 32px;
+    height: 32px;
+    line-height: 32px;
+    color: #52b8ff;
+    text-align: center;
+    margin-right: 8px;
+}
+.modal_box .salary_total h3 {
+    color: #808080;
+    font-weight: 400;
+    margin-right: 30px;
+}
+.modal_box .salary_total h4 {
+    font-size: 26px;
+    font-weight: 900;
+    color: #52b8ff;
+}

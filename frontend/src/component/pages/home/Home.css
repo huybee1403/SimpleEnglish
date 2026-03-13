@@ -1,0 +1,244 @@
+.layout {
+    display: flex;
+    gap: 32px;
+    padding-right: 32px;
+}
+.layout_content {
+    width: 80%;
+}
+.loading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.pagination {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    font-size: 14px;
+    font-weight: normal;
+}
+.pagination .pagination_number {
+    margin-right: 12px;
+    color: #808080;
+}
+.pagination_number span:nth-child(2) {
+    margin: 0 8px;
+}
+.pagination .pagination_number span:first-child,
+.pagination_arrow span {
+    margin: 0 4px;
+    border-radius: 8px;
+    border: 1px solid #cccccc;
+    width: 30px;
+    height: 30px;
+    line-height: 30px;
+    text-align: center;
+    display: inline-block;
+    color: #808080;
+}
+.pagination_arrow span {
+    cursor: pointer;
+    transition: 0.5s;
+}
+.pagination_arrow span:hover {
+    background-color: #f6f6f6;
+}
+.disable {
+    cursor: not-allowed !important;
+    opacity: 0.3;
+}
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    pointer-events: none;
+    width: 100vw;
+    height: 100vh;
+    transition: 0.5s;
+    z-index: 9999;
+    background: rgba(91, 101, 110, 0.5);
+    backdrop-filter: blur(4px);
+    padding: 0;
+    overflow: auto;
+}
+.modal.active {
+    opacity: 1;
+}
+
+.modal .modal_box .modal-close {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    border: 1px solid rgb(204, 204, 204);
+    border-radius: 50%;
+    cursor: pointer;
+}
+.modal .modal_box {
+    position: relative;
+    max-width: 640px;
+    left: 50%;
+    pointer-events: none;
+    transform: translateX(-50%);
+    padding: 32px;
+    transition: 0.3s;
+    background-color: #fff;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+    border-radius: 14px;
+}
+.modal.active .modal_box {
+    top: 4%;
+    pointer-events: visible;
+    transition-delay: 0.3s;
+}
+.modal .modal_box form label {
+    margin-bottom: 8px;
+    display: block;
+}
+.modal .modal_box form div {
+    margin-bottom: 16px;
+}
+
+.modal .modal_box form input {
+    outline: none;
+    width: 100%;
+    border: 0.5px solid #cccccc;
+    padding: 12px;
+    transition: 0.5s;
+    border-radius: 6px;
+}
+.modal .modal_box form textarea {
+    width: 100%;
+    min-height: 160px;
+    padding: 12px;
+    resize: vertical;
+    outline: none;
+    border: 0.5px solid #cccccc;
+    border-radius: 6px;
+    transition: 0.5s;
+}
+.modal .modal_box form input[readonly] {
+    background-color: #cccaca;
+    pointer-events: none;
+}
+.modal .modal_box form input:focus {
+    border-color: #52b8ff;
+    background: #ffffff;
+    box-shadow: 0px 0px 2px 0px #52b8ff;
+}
+.modal .modal_box form textarea:focus {
+    border-color: #52b8ff;
+    background: #ffffff;
+    box-shadow: 0px 0px 2px 0px #52b8ff;
+}
+.modal .modal_box form select {
+    width: 100%;
+    cursor: pointer;
+    padding: 12px;
+    font-size: 14px;
+    border: 0.5px solid #ddd;
+    border-radius: 6px;
+    background-color: #fff;
+    color: #333;
+    transition: all 0.3s ease;
+}
+
+.modal .modal_box form select:hover {
+    border-color: #52b8ff;
+    background-color: #f1f1f1;
+}
+
+/* Styling khi select có focus */
+.modal .modal_box form select:focus {
+    border-color: #52b8ff;
+    outline: none;
+    background-color: #fff;
+}
+.modal .modal_box form button {
+    margin-top: 16px;
+    border-radius: 8px;
+    background: #52b8ff;
+    padding: 10px 24px 12px;
+    color: #fff;
+    font-weight: 500;
+    text-transform: none;
+    font-size: 16px;
+    display: inline-flex;
+    gap: 8px;
+    border: none;
+    text-align: center;
+    cursor: pointer;
+}
+.modal .modal_box form .err {
+    font-size: 10px;
+    margin-top: 8px;
+    color: #ff0000; /* Placeholder for $error-color */
+}
+
+.headline {
+    font-size: 26px;
+    font-weight: 400;
+    margin-bottom: 32px;
+    color: #52b8ff;
+}
+.modal .modal_box .confirm_infor {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+.modal .modal_box .confirm_infor h3 {
+    color: #808080;
+}
+.modal .modal_box .confirm_infor i {
+    color: #f44336;
+    font-size: 26px;
+}
+.modal .modal_box .confirm_button {
+    text-align: right;
+}
+.modal .modal_box .confirm_button .out-button {
+    border-radius: 8px;
+    margin-right: 4px;
+    border: 1px solid #cccccc;
+    padding: 8px 12px;
+    color: #4d4d4d;
+    background-color: #fff;
+    font-weight: 500;
+    font-size: 14px;
+    display: inline-block;
+    text-align: center;
+    cursor: pointer;
+}
+.modal .modal_box .confirm_button .delete-button {
+    border-radius: 8px;
+    border: none;
+    padding: 8px 12px;
+    color: #f6fbff;
+    background-color: #52b8ff;
+    font-weight: 500;
+    font-size: 14px;
+    display: inline-block;
+    text-align: center;
+    cursor: pointer;
+}
+@media (max-width: 991px) {
+    .layout {
+        display: block;
+        padding: 12px;
+    }
+    .layout_content {
+        width: 100%;
+    }
+}

@@ -1,0 +1,102 @@
+.salary_form {
+    width: 50%;
+    margin-left: auto;
+    margin-top: 32px;
+}
+
+.salary_form .salary_input {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    justify-content: flex-end;
+    margin-bottom: 16px;
+}
+
+.salary_form .salary_input span {
+    white-space: nowrap;
+}
+
+/* input wrapper */
+.salary_form .salary_input .c-form-border {
+    transition: border-color 0.5s ease-in-out;
+    border-radius: 6px;
+    background: #ffffff;
+    cursor: pointer;
+    position: relative;
+}
+
+/* VND */
+.salary_form .salary_input .c-form-border span {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #808080;
+    font-weight: 300;
+    z-index: 1;
+}
+
+/* input */
+.salary_form .salary_input .c-form-border .c_input {
+    border: 0.5px solid #cccccc;
+    padding: 12px 40px 12px 12px;
+    transition: 0.5s;
+    height: 100%;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+.salary_form .salary_input .c-form-border .c_input:disabled {
+    background: #f6f6f6;
+}
+
+.salary_form .salary_input .c-form-border .c_input:focus {
+    outline: none;
+    border-color: #52b8ff;
+}
+
+/* ===== OTHER ===== */
+.salary_form textarea {
+    border-radius: 8px;
+    border: none;
+    display: block;
+    padding: 16px;
+    width: 100%;
+    outline: none;
+    resize: vertical;
+    height: 200px;
+    background: #f6f6f6;
+    color: #808080;
+}
+
+/* ===== TOTAL ===== */
+.salary_total {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-top: 32px;
+}
+
+.salary_total i {
+    border-radius: 8px;
+    background: #dcf1ff;
+    width: 32px;
+    height: 32px;
+    line-height: 32px;
+    color: #52b8ff;
+    text-align: center;
+    margin-right: 8px;
+}
+
+.salary_total h3 {
+    color: #808080;
+    font-weight: 400;
+    margin-right: 30px;
+}
+
+.salary_total h4 {
+    font-size: 26px;
+    font-weight: 900;
+    color: #52b8ff;
+}

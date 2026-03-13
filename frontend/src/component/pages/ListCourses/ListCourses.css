@@ -1,0 +1,67 @@
+.layout-box .table-1 td .name {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1a1a1a;
+}
+.layout-box .table-1 td .teacher_name {
+    font-weight: 500;
+    color: #52b8ff;
+}
+.layout-box .table-1 td i {
+    cursor: pointer;
+    transition: 0.3s;
+}
+.layout-box .table-1 td i:hover {
+    color: #52b8ff;
+}
+.layout-box .none_class {
+    font-size: 16px;
+    font-weight: 500;
+    color: red;
+    text-align: center;
+}
+.tab .tab-menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+.tab .tab-menu li {
+    position: relative;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    overflow: hidden;
+}
+
+/* Hiệu ứng nền và màu chữ khi hover */
+.tab .tab-menu li:hover {
+    background-color: #f6fbff;
+    color: #52b8ff;
+}
+.tab .tab-menu li.active {
+    background-color: #f6fbff;
+    color: #52b8ff;
+}
+
+/* Thanh hiệu ứng ở dưới */
+.tab .tab-menu li::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    height: 2px;
+    width: 100%;
+    background-color: #52b8ff;
+    transform: translateX(-50%) scaleX(0);
+    transition: 0.3s ease;
+}
+
+/* Khi hover, thanh bung ra từ giữa */
+.tab .tab-menu li:hover::after {
+    transform: translateX(-50%) scaleX(1);
+}
+.tab .tab-menu li.active::after {
+    transform: translateX(-50%) scaleX(1);
+}

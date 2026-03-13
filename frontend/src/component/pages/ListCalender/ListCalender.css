@@ -1,0 +1,157 @@
+.date-picker-container {
+    position: relative;
+    cursor: pointer;
+}
+
+.hidden-date-input {
+    position: absolute;
+    bottom: -10%;
+    opacity: 0;
+    pointer-events: none;
+    width: 0;
+    height: 0;
+}
+.selected-date-display {
+    font-size: 16px;
+}
+.card-container {
+    background-color: #f6fbff9c;
+    border-radius: 8px;
+    padding: 16px;
+    color: #000000;
+    border: 1px solid #52b8ff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: 0.3s ease;
+}
+.card-container:nth-child(n + 2) {
+    margin-top: 16px;
+}
+.card-container.canceled {
+    background: #fdd9d7;
+    border: 1px solid #f44336;
+    color: #f44336;
+}
+.card-container.makeup {
+    background-color: #fff2b2b4;
+    border: 1px solid #e7da76;
+    color: #7a5900;
+}
+.card-container .card-headline {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #52b8ff;
+}
+.card-container.canceled .card-headline {
+    color: #333333;
+}
+.card-container.makeup .card-headline {
+    color: #333333;
+}
+.card-container:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+.class-legend {
+    display: flex;
+    gap: 16px;
+    margin-top: 16px;
+    flex-wrap: wrap;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    color: #333;
+}
+
+.legend-color {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border-radius: 4px;
+    margin-right: 6px;
+    border: 1px solid #ccc;
+}
+
+/* Màu tương ứng */
+.legend-color.normal {
+    background-color: #f6fbff9c;
+    border: 1px solid #52b8ff;
+}
+
+.legend-color.canceled {
+    background-color: #fdd9d7;
+    border: 1px solid #f44336;
+}
+
+.legend-color.makeup {
+    background-color: #fff2b2;
+    border: 1px solid #e7da76;
+}
+
+.substitute-tag {
+    font-size: 12px;
+    color: #f44336;
+    font-weight: 500;
+    margin-left: 4px;
+}
+
+/* Lọc Ca Học */
+.shift-filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+.shift-filter button {
+    position: relative;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 8px;
+    background-color: #f3f3f3;
+    color: #333;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+    overflow: hidden;
+}
+
+/* Hover: đổi nền + chữ */
+.shift-filter button:hover {
+    background-color: #f6fbff;
+    color: #52b8ff;
+}
+
+/* Thanh hiệu ứng chạy từ giữa ra */
+.shift-filter button::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    height: 2px;
+    width: 100%;
+    background-color: #52b8ff;
+    transform: translateX(-50%) scaleX(0);
+    transform-origin: center;
+    transition: transform 0.3s ease;
+}
+
+/* Khi hover: bung ra */
+.shift-filter button:hover::after {
+    transform: translateX(-50%) scaleX(1);
+}
+
+/* Nút đang được chọn (active) */
+.shift-filter button.active {
+    background-color: #52b8ff;
+    color: white;
+    border-color: #52b8ff;
+}
+
+/* Khi active thì thanh luôn hiển thị */
+.shift-filter button.active::after {
+    transform: translateX(-50%) scaleX(1);
+}

@@ -1,0 +1,140 @@
+.layout-box-2 {
+    border-radius: 20px;
+    background: #ffffff;
+    padding: 32px;
+    width: 60%;
+    margin: 48px auto;
+}
+.layout-box-2 .headline-2 {
+    font-size: 26px;
+    font-weight: 600;
+    margin-bottom: 32px;
+}
+.layout-box-2 form label {
+    margin-bottom: 8px;
+    display: block;
+}
+.layout-box-2 form div {
+    margin-bottom: 16px;
+}
+.layout-box-2 form input {
+    outline: none;
+    width: 100%;
+    border: 0.5px solid #cccccc;
+    padding: 12px;
+    transition: 0.5s;
+    border-radius: 6px;
+}
+.layout-box-2 form input[readonly] {
+    background-color: #cccaca;
+    pointer-events: none;
+}
+.layout-box-2 form input:focus {
+    border-color: #52b8ff;
+    background: #ffffff;
+    box-shadow: 0px 0px 2px 0px #52b8ff;
+}
+.layout-box-2 form button {
+    margin-top: 16px;
+    border-radius: 8px;
+    background: #52b8ff;
+    padding: 10px 24px 12px;
+    color: #fff;
+    font-weight: 500;
+    text-transform: none;
+    font-size: 16px;
+    display: inline-flex;
+    gap: 8px;
+    border: none;
+    text-align: center;
+    cursor: pointer;
+}
+
+.layout-box-2 form .err {
+    font-size: 10px;
+    margin-top: 8px;
+    color: #ff0000; /* Placeholder for $error-color */
+}
+.layout-box-2 form .c-upload-image {
+    width: 50%;
+    display: flex;
+
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.layout-box-2 form .c-upload-image .c_thumb {
+    overflow: hidden;
+    line-height: 0;
+    margin-bottom: 10px;
+    width: 27%;
+    border-radius: 50%;
+}
+
+.c_thumb,
+.c_thumb > div,
+.c_thumb img {
+    width: 100%;
+    aspect-ratio: 1 / 1; /* Chiều cao = chiều rộng */
+    border-radius: 50%;
+    overflow: hidden;
+    object-fit: cover;
+    display: block;
+}
+
+.layout-box-2 form .c-upload-image .c_btn {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.layout-box-2 form .c-upload-image .c_btn .c-button-1 {
+    border-radius: 8px;
+    background: #52b8ff;
+    padding: 8px 12px;
+    color: #fff;
+    font-weight: 500;
+    text-transform: none;
+    font-size: 14px;
+    display: inline-flex;
+    gap: 8px;
+    box-shadow: none;
+    text-align: center;
+    transition: 0.5s;
+    cursor: pointer;
+}
+.layout-box-2 form .c-upload-image .c_btn .c-button-2 {
+    border-radius: 8px;
+    border: 1px solid #cccccc;
+    padding: 7px 12px;
+    color: #4d4d4d;
+    background-color: #fff;
+    font-weight: 500;
+    text-transform: none;
+    font-size: 14px;
+    display: inline-block;
+    box-shadow: none;
+    text-align: center;
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+@media (max-width: 1447px) {
+    .layout-box-2 {
+        width: 100%;
+    }
+}
+@media (max-width: 684px) {
+    .layout-box-2 form .c-upload-image {
+        width: 60%;
+        flex-wrap: wrap;
+    }
+    .layout-box-2 form .c-upload-image .c_thumb {
+        width: 30%;
+    }
+}
+@media (max-width: 589px) {
+    .layout-box-2 form .c-upload-image .c_thumb {
+        width: 50%;
+    }
+}

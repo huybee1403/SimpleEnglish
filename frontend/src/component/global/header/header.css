@@ -1,0 +1,221 @@
+.header {
+    border-radius: 64px;
+    background: #ffffff;
+    padding: 16px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 16px;
+    margin-bottom: 48px;
+}
+.header-intro h3 {
+    font-weight: normal;
+}
+h3 {
+    font-size: 16px;
+    font-weight: 600;
+}
+.header-user {
+    position: relative;
+    margin-left: 32px;
+}
+.header-user_infor {
+    display: flex;
+    gap: 12px;
+    cursor: pointer;
+}
+.header-user_thumb {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border: 1px solid #cccccc;
+    border-radius: 50%;
+}
+.header-user_thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.header-user_name p {
+    margin-bottom: 0;
+    color: #808080;
+    text-transform: capitalize;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0.2px;
+}
+.header-user_dropdown li a {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    gap: 8px;
+    padding: 4px 8px;
+    transition: 0.3s;
+}
+.header-user_dropdown.active {
+    top: 60px;
+    opacity: 1;
+    pointer-events: visible;
+}
+.header-user_dropdown {
+    position: absolute;
+    left: 0;
+    width: 160px;
+    border-radius: 20px;
+    background: #ffffff;
+    box-shadow: 0px 2px 4px 0px rgba(0, 39, 65, 0.2);
+    padding: 8px;
+    top: 60px;
+    opacity: 0;
+    z-index: 1;
+    pointer-events: none;
+    transition: 0.3s;
+}
+.header-hamburger {
+    display: none;
+}
+.header-noti {
+    margin-left: auto;
+    position: relative;
+}
+.header-bell {
+    border: 1px solid #cccccc;
+    font-size: 16px;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    cursor: pointer;
+    color: #808080;
+    position: relative;
+}
+.header-bell::before {
+    content: "";
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    opacity: 0;
+    top: 3px;
+    right: 1px;
+    background-color: #f17e01;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+.header-bell.active::before {
+    opacity: 1;
+}
+
+.header-list {
+    position: absolute;
+    right: 0;
+    width: 500px;
+    border-radius: 20px;
+    background: #ffffff;
+    box-shadow: 0px 2px 4px 0px rgba(0, 39, 65, 0.2);
+    padding: 24px;
+    top: 100px;
+    z-index: 9999;
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.3s;
+}
+.header-list.active {
+    top: 40px;
+    opacity: 1;
+    pointer-events: visible;
+}
+.noti-close {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    border: 1px solid rgb(204, 204, 204);
+    border-radius: 50%;
+    cursor: pointer;
+}
+.header-list_top h3 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+.header .tab .tab-content {
+    max-height: 420px;
+    overflow-y: auto;
+    padding-right: 20px;
+}
+.noti-list_item {
+    display: flex;
+    margin: 24px 0;
+}
+.noti-list_item-thumb {
+    width: 48px;
+    height: 48px;
+    margin-top: 5px;
+    margin-right: 13px;
+}
+.noti-list_item-content {
+    width: calc(100% - 63px);
+}
+.noti-list_item-content h3 {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+.noti-list_item-content .info {
+    margin-bottom: 10px;
+}
+.noti-list_item-content .info li {
+    display: inline-block;
+    margin-right: 10px;
+    color: #808080;
+    line-height: 1rem;
+    letter-spacing: 0.025rem;
+    font-size: 12px;
+}
+.noti-list_item-content .info li span {
+    color: red;
+    font-weight: 600;
+}
+.noti-list_item-content .content {
+    font-weight: 600;
+    color: #4d4d4d;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    tab-size: 4;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+@media (max-width: 991px) {
+    .header {
+        margin-top: 0;
+    }
+    .header-intro {
+        display: none;
+    }
+    .header-hamburger {
+        display: block;
+        font-size: 20px;
+    }
+}
+@media (max-width: 800px) {
+    .header-noti {
+        position: static;
+    }
+    .header-list.active {
+        top: 80px;
+    }
+    .header-list {
+        width: 80%;
+        right: 20px;
+    }
+}
